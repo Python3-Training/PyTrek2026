@@ -8,7 +8,7 @@ Here in **Bay 26** - and as time permits - we're busy bolting-on graphical user 
 
 (😏Government fundings / deficits / inflation / lobbies un-required?🤔)
 
-![PyTrek 9000](https://github.com/Python3-Training/PyTrek-9000/blob/master/PyTrek.png)
+![PyTrek 9000](https://github.com/Python3-Training/PyTrek2026/blob/main/PyTrek/PyTrek.png)
 
 Originally written in B.A.S.I.C, from C/C++, FORTRAN, C#, Python 2 ... and now Python 3, many have been inspired to re-create, improve, and / or simply experiment with the concept.
 
