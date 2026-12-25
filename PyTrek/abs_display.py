@@ -1,8 +1,8 @@
 # MISSION: PyTrek - The NEXT Generation.
 # STATUS: Testing
-# VERSION: 0.0.0
+# VERSION: 1.0.0
 # NOTES: See https://github.com/Python3-Training/PyTrek2026
-# DATE: 2026-05-30 09:21:29
+# DATE: 2026-12-25 10:16:57
 # FILE: abs_display.py
 # AUTHOR: See https://ko-fi.com/randallnagy
 #
@@ -26,8 +26,9 @@ class AbsDisplay(abc.ABC):
     '''
 
     ST_DEFAULT = 'd'
-    ST_CONSOLE = 'c'
+    ST_CONSOLE = 'c' # T.U.I
     ST_NETWORK = 'n'
+    ST_TCONSOLE= 't' # G.U.I
     
     def __init__(self, type_ = ST_DEFAULT, width = 80, height = 24):
         super().__init__()
