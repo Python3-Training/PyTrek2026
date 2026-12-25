@@ -14,7 +14,7 @@ Originally written in B.A.S.I.C, from C/C++, FORTRAN, C#, Python 2 ... and now P
 
 So far:
 
-* Converted from Python 2, to Python 3. 
+* Converted [from Python 2, to Python 3](https://github.com/Python3-Training/PyTrek). 
 
 * Changed in-system coordinates to simple 'chess like' (b,4 (etc)) references.
 
