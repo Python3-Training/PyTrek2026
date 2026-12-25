@@ -26,7 +26,7 @@ So far:
 
 * Heavily re-factored for growth, testing, re-use, and maintenance using modern Python.
 
-* GUI detection, upgrade & retrofit underway! 🎄
+* GUI detection, upgrade & [retrofit underway](https://github.com/Python3-Training/PyTrek2026)! 🎄
 
 Video: [Game Overview](https://s3.amazonaws.com/soft9000.com/vids/2020_12_24_StarTrek2020_Overview.mp4)
 
