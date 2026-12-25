@@ -1,8 +1,12 @@
 ***
-# PyTrek 9000
+# PyTrek 9000: Bay '26
 ***
 
-The original free-and-open Star Trek console game was THE most played game of the day .... back in the 1970's! 
+The original free-and-open Star Trek console game was THE most played game of the day .... back in the 1970's.
+
+Here in **Bay 26** - and as time permits - we're busy bolting-on graphical user interfaces, superior instrumentation, multi-player 'ops and more.
+
+(😏Government fundings / deficits / inflation / lobbies un-required?🤔)
 
 ![PyTrek 9000](https://github.com/Python3-Training/PyTrek-9000/blob/master/PyTrek.png)
 
@@ -22,7 +26,7 @@ So far:
 
 * Heavily re-factored for growth, testing, re-use, and maintenance using modern Python.
 
-* GUI detection, upgrade & retrofit underway!
+* GUI detection, upgrade & retrofit underway! 🎄
 
 Video: [Game Overview](https://s3.amazonaws.com/soft9000.com/vids/2020_12_24_StarTrek2020_Overview.mp4)
 
